@@ -18,8 +18,8 @@ public class ClientServiceApplication {
     public CommandLineRunner commandLineRunner(CustomerRepository customerRepository) {
         return args -> {
             customerRepository.save(Customer.builder()
-                    .name("Younes")
-                    .email("Younestaje@gmail.com").build());
+                    .name("Filali Omar")
+                    .email("filaliomar070@gmail.com").build());
             customerRepository.save(Customer.builder()
                     .name("Fouad")
                     .email("Fouad@gmail.com").build());

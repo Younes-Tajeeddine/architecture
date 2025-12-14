@@ -28,6 +28,8 @@ public class Livraison {
     @Enumerated(EnumType.STRING)
     private StatutLivraison statut;
 
+    private java.time.LocalDate dateLivraisonPrevue;
+
     private LocalDateTime dateLivraison;
 
     private LocalDateTime dateCreation;

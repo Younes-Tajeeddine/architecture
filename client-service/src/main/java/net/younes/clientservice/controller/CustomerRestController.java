@@ -9,7 +9,6 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/customers")
-@CrossOrigin("http://localhost:3000")
 public class CustomerRestController {
 
     @Autowired
@@ -18,6 +17,11 @@ public class CustomerRestController {
     @GetMapping
     public List<Customer> getAll() {
         return repo.findAll();
+    }
+
+    @GetMapping("/{id}")
+    public Customer getCustomerById(@PathVariable Long id) {
+        return repo.findById(id).orElseThrow(() -> new RuntimeException("Customer not found"));
     }
 
     @PostMapping

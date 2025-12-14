@@ -26,14 +26,15 @@ public class GatewayServiceApplication {
     ) {
         return new DiscoveryClientRouteDefinitionLocator(rdc,dlp);}
 
-    // *** NOUVEAU BEAN DE CONFIGURATION CORS ***
+    // *** CONFIGURATION CORS ***
     @Bean
     public CorsWebFilter corsWebFilter() {
         CorsConfiguration corsConfig = new CorsConfiguration();
-        corsConfig.addAllowedOrigin("http://localhost:3000"); // Votre frontend
+        corsConfig.addAllowedOriginPattern("*"); // Autoriser toutes les origines (en dev)
         corsConfig.addAllowedMethod("*");
         corsConfig.addAllowedHeader("*");
         corsConfig.setAllowCredentials(true);
+        corsConfig.setMaxAge(3600L);
 
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
         source.registerCorsConfiguration("/**", corsConfig); // Appliquer à toutes les routes

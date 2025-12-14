@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-@CrossOrigin(origins = "http://localhost:3000")
+
 @RestController
 @RequestMapping("/api/commandes")
 public class CommandeRestController {
@@ -23,6 +23,9 @@ public class CommandeRestController {
 
     @Autowired
     private ProductRestClient productRestClient;
+
+    @Autowired
+    private net.younes.commandeservice.feign.LivraisonRestClient livraisonRestClient;
 
     @GetMapping
     public List<Commande> getAllCommandes() {
@@ -41,8 +44,23 @@ public class CommandeRestController {
 
     @PostMapping("/addProduct")
     public Commande createCommande(@RequestBody Commande commande) {
+        // Établir la relation bidirectionnelle avant de sauvegarder
+        if (commande.getProductItems() != null) {
+            for (ProductItem item : commande.getProductItems()) {
+                item.setCmd(commande);
+            }
+        }
         // Sauvegarder la commande et ses ProductItems
         Commande saved = commandeRepository.save(commande);
+        
+        // Créer la livraison automatiquement
+        try {
+            String dateStr = saved.getExpectedDeliveryDate() != null ? saved.getExpectedDeliveryDate().toString() : null;
+            livraisonRestClient.createLivraison(saved.getId(), saved.getCustomerId(), saved.getDeliveryAddress(), dateStr);
+        } catch (Exception e) {
+            System.err.println("⚠️ Impossible de créer la livraison : " + e.getMessage());
+        }
+
         enrichCommande(saved); // remplir les objets Product et Customer
         return saved;
     }

@@ -14,7 +14,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/livraisons")
 @RequiredArgsConstructor
-@CrossOrigin(origins = "http://localhost:3000") // Pour React
+
 public class LivraisonRestController {
 
     private final LivraisonService livraisonService;
@@ -35,8 +35,11 @@ public class LivraisonRestController {
     }
 
     @PostMapping
-    public Livraison createLivraison(@RequestParam Long commandeId, @RequestParam Long customerId) {
-        return livraisonService.createLivraison(commandeId, customerId);
+    public Livraison createLivraison(@RequestParam Long commandeId, 
+                                     @RequestParam Long customerId,
+                                     @RequestParam(required = false) String address,
+                                     @RequestParam(required = false) String datePrevu) {
+        return livraisonService.createLivraison(commandeId, customerId, address, datePrevu);
     }
 
     @PutMapping("/{id}/statut")

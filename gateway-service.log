@@ -1,0 +1,124 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< net.Younes:gateway-service >---------------------
+[INFO] Building gateway-service 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.8:run (default-cli) > test-compile @ gateway-service >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ gateway-service ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ gateway-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ gateway-service ---
+[INFO] skip non existing resourceDirectory /Users/omarfilali/Desktop/architecture/gateway-service/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ gateway-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:3.5.8:run (default-cli) < test-compile @ gateway-service <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.8:run (default-cli) @ gateway-service ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.8)
+
+2025-12-14T20:02:45.574+01:00  INFO 74834 --- [gateway-service] [           main] n.y.g.GatewayServiceApplication          : Starting GatewayServiceApplication using Java 17.0.17 with PID 74834 (/Users/omarfilali/Desktop/architecture/gateway-service/target/classes started by omarfilali in /Users/omarfilali/Desktop/architecture/gateway-service)
+2025-12-14T20:02:45.575+01:00  INFO 74834 --- [gateway-service] [           main] n.y.g.GatewayServiceApplication          : No active profile set, falling back to 1 default profile: "default"
+2025-12-14T20:02:46.178+01:00  INFO 74834 --- [gateway-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=8b239bd5-9efe-346b-a862-7be28e46db82
+2025-12-14T20:02:46.605+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2025-12-14T20:02:46.605+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2025-12-14T20:02:46.605+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2025-12-14T20:02:46.605+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2025-12-14T20:02:46.605+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2025-12-14T20:02:46.605+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2025-12-14T20:02:46.605+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2025-12-14T20:02:46.605+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2025-12-14T20:02:46.605+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2025-12-14T20:02:46.605+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2025-12-14T20:02:46.606+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2025-12-14T20:02:46.606+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2025-12-14T20:02:46.606+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2025-12-14T20:02:46.606+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2025-12-14T20:02:46.708+01:00  INFO 74834 --- [gateway-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-12-14T20:02:46.825+01:00  INFO 74834 --- [gateway-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-12-14T20:02:46.838+01:00  WARN 74834 --- [gateway-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-12-14T20:02:46.868+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-12-14T20:02:46.883+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-12-14T20:02:46.887+01:00  INFO 74834 --- [gateway-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-12-14T20:02:46.892+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-12-14T20:02:46.892+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-12-14T20:02:46.892+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-12-14T20:02:46.892+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-12-14T20:02:46.892+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-12-14T20:02:46.892+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-12-14T20:02:46.892+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-12-14T20:02:47.127+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-12-14T20:02:47.128+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-12-14T20:02:47.129+01:00  INFO 74834 --- [gateway-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-12-14T20:02:47.130+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1765738967130 with initial instances count: 5
+2025-12-14T20:02:47.132+01:00  INFO 74834 --- [gateway-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application GATEWAY-SERVICE with eureka with status UP
+2025-12-14T20:02:47.132+01:00  INFO 74834 --- [gateway-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1765738967132, current=UP, previous=STARTING]
+2025-12-14T20:02:47.133+01:00  INFO 74834 --- [gateway-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY-SERVICE/mbp-de-omar:gateway-service:8888: registering service...
+2025-12-14T20:02:47.163+01:00  INFO 74834 --- [gateway-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY-SERVICE/mbp-de-omar:gateway-service:8888 - registration status: 204
+2025-12-14T20:02:47.266+01:00  INFO 74834 --- [gateway-service] [           main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8888 (http)
+2025-12-14T20:02:47.267+01:00  INFO 74834 --- [gateway-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8888
+2025-12-14T20:02:47.291+01:00  INFO 74834 --- [gateway-service] [           main] n.y.g.GatewayServiceApplication          : Started GatewayServiceApplication in 1.946 seconds (process running for 2.219)
+2025-12-14T20:02:47.293+01:00  WARN 74834 --- [gateway-service] [           main] o.s.b.c.p.m.PropertiesMigrationListener  : 
+The use of configuration keys that have been renamed was found in the environment:
+
+Property source 'Config resource 'class path resource [application.properties]' via location 'optional:classpath:/'':
+	Key: spring.cloud.gateway.discovery.locator.enabled
+		Line: 6
+		Replacement: spring.cloud.gateway.server.webflux.discovery.locator.enabled
+	Key: spring.cloud.gateway.discovery.locator.lower-case-service-id
+		Line: 7
+		Replacement: spring.cloud.gateway.server.webflux.discovery.locator.lower-case-service-id
+
+
+Each configuration key has been temporarily mapped to its replacement for your convenience. To silence this warning, please update your configuration to use the new keys.
+
+2025-12-14T20:03:32.424+01:00 ERROR 74834 --- [gateway-service] [ctor-http-nio-3] i.n.r.d.DnsServerAddressStreamProviders  : Unable to load io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'. Use DEBUG level to see the full stack: java.lang.UnsatisfiedLinkError: failed to load the required native library
+2025-12-14T20:07:46.922+01:00  INFO 74834 --- [gateway-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-12-14T20:07:47.589+01:00  INFO 74834 --- [gateway-service] [beatExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY-SERVICE/mbp-de-omar:gateway-service:8888 - Re-registering apps/GATEWAY-SERVICE
+2025-12-14T20:07:47.590+01:00  INFO 74834 --- [gateway-service] [beatExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY-SERVICE/mbp-de-omar:gateway-service:8888: registering service...
+2025-12-14T20:07:47.634+01:00  INFO 74834 --- [gateway-service] [beatExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY-SERVICE/mbp-de-omar:gateway-service:8888 - registration status: 204
+2025-12-14T20:12:46.987+01:00  INFO 74834 --- [gateway-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-12-14T20:15:14.133+01:00  INFO 74834 --- [gateway-service] [ionShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application GATEWAY-SERVICE with eureka with status DOWN
+2025-12-14T20:15:14.138+01:00  INFO 74834 --- [gateway-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1765739714138, current=DOWN, previous=UP]
+2025-12-14T20:15:14.139+01:00  INFO 74834 --- [gateway-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY-SERVICE/mbp-de-omar:gateway-service:8888: registering service...
+2025-12-14T20:15:14.162+01:00  INFO 74834 --- [gateway-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY-SERVICE/mbp-de-omar:gateway-service:8888 - registration status: 204
+2025-12-14T20:15:14.167+01:00  INFO 74834 --- [gateway-service] [ionShutdownHook] o.s.b.w.embedded.netty.GracefulShutdown  : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-14T20:15:14.175+01:00  INFO 74834 --- [gateway-service] [ netty-shutdown] o.s.b.w.embedded.netty.GracefulShutdown  : Graceful shutdown complete
+2025-12-14T20:15:16.260+01:00  INFO 74834 --- [gateway-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-12-14T20:15:19.268+01:00  WARN 74834 --- [gateway-service] [coveryClient-%d] c.netflix.discovery.TimedSupervisorTask  : task supervisor shutting down, can't accept the task
+2025-12-14T20:15:19.268+01:00  INFO 74834 --- [gateway-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-12-14T20:15:19.281+01:00  INFO 74834 --- [gateway-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY-SERVICE/mbp-de-omar:gateway-service:8888 - deregister  status: 200
+2025-12-14T20:15:19.281+01:00  INFO 74834 --- [gateway-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  12:36 min
+[INFO] Finished at: 2025-12-14T20:15:19+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.5.8:run (default-cli) on project gateway-service: Process terminated with exit code: 143 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

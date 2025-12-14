@@ -21,13 +21,17 @@ public class LivraisonService {
     private final CommandeRestClient commandeRestClient;
     private final CustomerRestClient customerRestClient;
 
-    public Livraison createLivraison(Long commandeId, Long customerId) {
+    public Livraison createLivraison(Long commandeId, Long customerId, String address, String datePrevu) {
         Customer customer = customerRestClient.getCustomerById(customerId);
+        
+        String adresseFinale = (address != null && !address.trim().isEmpty()) ? address : "Adresse: " + customer.getName();
+        java.time.LocalDate dateP = (datePrevu != null) ? java.time.LocalDate.parse(datePrevu) : null;
 
         Livraison livraison = Livraison.builder()
                 .commandeId(commandeId)
                 .customerId(customerId)
-                .adresseLivraison("Adresse: " + customer.getName())
+                .adresseLivraison(adresseFinale)
+                .dateLivraisonPrevue(dateP)
                 .statut(StatutLivraison.EN_ATTENTE)
                 .dateCreation(LocalDateTime.now())
                 .build();
@@ -60,7 +64,23 @@ public class LivraisonService {
     }
 
     public List<Livraison> getAllLivraisons() {
-        return livraisonRepository.findAll();
+        List<Livraison> livraisons = livraisonRepository.findAll();
+        livraisons.forEach(this::enrichLivraison);
+        return livraisons;
+    }
+
+    private void enrichLivraison(Livraison livraison) {
+        try {
+            if(livraison.getCommandeId() != null) {
+                livraison.setCommande(commandeRestClient.getCommandeById(livraison.getCommandeId()));
+            }
+            if(livraison.getCustomerId() != null) {
+                livraison.setCustomer(customerRestClient.getCustomerById(livraison.getCustomerId()));
+            }
+        } catch (Exception e) {
+            // Ignorer les erreurs d'enrichissement pour ne pas bloquer la liste
+            System.err.println("Erreur enrichissement livraison " + livraison.getId() + ": " + e.getMessage());
+        }
     }
 
     public List<Livraison> getLivraisonsByCustomer(Long customerId) {

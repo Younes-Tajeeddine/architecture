@@ -1,0 +1,132 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< net.Younes:produit-service >---------------------
+[INFO] Building produit-service 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.8:run (default-cli) > test-compile @ produit-service >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ produit-service ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ produit-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 5 source files with javac [debug parameters release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ produit-service ---
+[INFO] skip non existing resourceDirectory /Users/omarfilali/Desktop/architecture/produit-service/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ produit-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:3.5.8:run (default-cli) < test-compile @ produit-service <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.8:run (default-cli) @ produit-service ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.8)
+
+2025-12-14T19:59:51.474+01:00  INFO 73006 --- [produit-service] [           main] n.y.p.ProduitServiceApplication          : Starting ProduitServiceApplication using Java 17.0.17 with PID 73006 (/Users/omarfilali/Desktop/architecture/produit-service/target/classes started by omarfilali in /Users/omarfilali/Desktop/architecture/produit-service)
+2025-12-14T19:59:51.476+01:00  INFO 73006 --- [produit-service] [           main] n.y.p.ProduitServiceApplication          : No active profile set, falling back to 1 default profile: "default"
+2025-12-14T19:59:52.298+01:00  INFO 73006 --- [produit-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-14T19:59:52.385+01:00  INFO 73006 --- [produit-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 80 ms. Found 1 JPA repository interface.
+2025-12-14T19:59:52.571+01:00  INFO 73006 --- [produit-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=54203764-f478-3001-adcc-1abcecc6a795
+2025-12-14T19:59:52.883+01:00  INFO 73006 --- [produit-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2025-12-14T19:59:52.895+01:00  INFO 73006 --- [produit-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-14T19:59:52.895+01:00  INFO 73006 --- [produit-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-14T19:59:52.940+01:00  INFO 73006 --- [produit-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-14T19:59:52.941+01:00  INFO 73006 --- [produit-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1431 ms
+2025-12-14T19:59:53.119+01:00  INFO 73006 --- [produit-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-14T19:59:53.276+01:00  INFO 73006 --- [produit-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:products-db user=SA
+2025-12-14T19:59:53.277+01:00  INFO 73006 --- [produit-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-14T19:59:53.297+01:00  INFO 73006 --- [produit-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-14T19:59:53.322+01:00  INFO 73006 --- [produit-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-14T19:59:53.338+01:00  INFO 73006 --- [produit-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-14T19:59:53.458+01:00  INFO 73006 --- [produit-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-14T19:59:53.510+01:00  INFO 73006 --- [produit-service] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-14T19:59:53.954+01:00  INFO 73006 --- [produit-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-14T19:59:53.975+01:00  INFO 73006 --- [produit-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-14T19:59:54.198+01:00  WARN 73006 --- [produit-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-14T19:59:54.721+01:00  INFO 73006 --- [produit-service] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:products-db'
+2025-12-14T19:59:54.743+01:00  INFO 73006 --- [produit-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-12-14T19:59:54.769+01:00  WARN 73006 --- [produit-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-12-14T19:59:54.772+01:00  INFO 73006 --- [produit-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-12-14T19:59:54.827+01:00  INFO 73006 --- [produit-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-12-14T19:59:54.858+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-12-14T19:59:54.860+01:00  INFO 73006 --- [produit-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-12-14T19:59:54.864+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-12-14T19:59:54.864+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-12-14T19:59:54.864+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-12-14T19:59:54.864+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-12-14T19:59:54.865+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-12-14T19:59:54.865+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-12-14T19:59:54.865+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-12-14T19:59:55.113+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-12-14T19:59:55.115+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-12-14T19:59:55.117+01:00  INFO 73006 --- [produit-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-12-14T19:59:55.119+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1765738795118 with initial instances count: 5
+2025-12-14T19:59:55.122+01:00  INFO 73006 --- [produit-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application PRODUIT-SERVICE with eureka with status UP
+2025-12-14T19:59:55.122+01:00  INFO 73006 --- [produit-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1765738795122, current=UP, previous=STARTING]
+2025-12-14T19:59:55.124+01:00  INFO 73006 --- [produit-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUIT-SERVICE/mbp-de-omar:produit-service:8082: registering service...
+2025-12-14T19:59:55.137+01:00  INFO 73006 --- [produit-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2025-12-14T19:59:55.138+01:00  INFO 73006 --- [produit-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8082
+2025-12-14T19:59:55.160+01:00  INFO 73006 --- [produit-service] [           main] n.y.p.ProduitServiceApplication          : Started ProduitServiceApplication in 4.069 seconds (process running for 4.487)
+2025-12-14T19:59:55.164+01:00  INFO 73006 --- [produit-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUIT-SERVICE/mbp-de-omar:produit-service:8082 - registration status: 204
+✅ Produits créés avec succès !
+net.younes.produitservice.entites.Product@1fb320de
+net.younes.produitservice.entites.Product@25a2702c
+net.younes.produitservice.entites.Product@23110196
+net.younes.produitservice.entites.Product@328446e1
+net.younes.produitservice.entites.Product@584f12eb
+2025-12-14T20:03:32.644+01:00  INFO 73006 --- [produit-service] [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-14T20:03:32.650+01:00  INFO 73006 --- [produit-service] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-14T20:03:32.678+01:00  INFO 73006 --- [produit-service] [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 28 ms
+2025-12-14T20:04:54.880+01:00  INFO 73006 --- [produit-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-12-14T20:07:56.625+01:00  INFO 73006 --- [produit-service] [beatExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUIT-SERVICE/mbp-de-omar:produit-service:8082 - Re-registering apps/PRODUIT-SERVICE
+2025-12-14T20:07:56.678+01:00  INFO 73006 --- [produit-service] [beatExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUIT-SERVICE/mbp-de-omar:produit-service:8082: registering service...
+2025-12-14T20:07:56.942+01:00  INFO 73006 --- [produit-service] [beatExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUIT-SERVICE/mbp-de-omar:produit-service:8082 - registration status: 204
+2025-12-14T20:09:54.903+01:00  INFO 73006 --- [produit-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-12-14T20:10:30.339+01:00  INFO 73006 --- [produit-service] [ionShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application PRODUIT-SERVICE with eureka with status DOWN
+2025-12-14T20:10:30.343+01:00  INFO 73006 --- [produit-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1765739430343, current=DOWN, previous=UP]
+2025-12-14T20:10:30.344+01:00  INFO 73006 --- [produit-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUIT-SERVICE/mbp-de-omar:produit-service:8082: registering service...
+2025-12-14T20:10:30.367+01:00  INFO 73006 --- [produit-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUIT-SERVICE/mbp-de-omar:produit-service:8082 - registration status: 204
+2025-12-14T20:10:30.370+01:00  INFO 73006 --- [produit-service] [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-14T20:10:30.469+01:00  INFO 73006 --- [produit-service] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-14T20:10:30.481+01:00  INFO 73006 --- [produit-service] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-14T20:10:30.502+01:00  INFO 73006 --- [produit-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-14T20:10:30.506+01:00  INFO 73006 --- [produit-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-14T20:10:30.507+01:00  INFO 73006 --- [produit-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-12-14T20:10:33.510+01:00  INFO 73006 --- [produit-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-12-14T20:10:33.526+01:00  INFO 73006 --- [produit-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUIT-SERVICE/mbp-de-omar:produit-service:8082 - deregister  status: 200
+2025-12-14T20:10:33.527+01:00  INFO 73006 --- [produit-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10:46 min
+[INFO] Finished at: 2025-12-14T20:10:33+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.5.8:run (default-cli) on project produit-service: Process terminated with exit code: 143 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
